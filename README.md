@@ -30,8 +30,8 @@ Scotty Snacks is a web application that helps CMU students discover, share, and 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Arya-Arjun183/FoodTracker.git
-   cd FoodTracker
+   git clone https://github.com/Arya-Arjun183/ScottySnacks.git
+   cd Scotty Snacks
    ```
 
 2. **Install dependencies**
