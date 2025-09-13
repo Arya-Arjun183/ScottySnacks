@@ -23,7 +23,7 @@ export default function GeminiChatCard({ locations, handleSendRequest, isLoading
     setChatRequested(true);
     setChatError("");
     setFollowUps([]); // Clear previous follow-ups
-    const locationsMessage = `${JSON.stringify(locations, null, 2)} This data is from an app where users can upload leftover food for people on the CMU campus to come and grab. based on this information about which food is available where on campus, give me a short blurb summary. you don't need to mention any locations without food and don't have any introduction to the blurb, just get straight into the description of which food is where. Make the info flow smoothly limit the blurb to 2-3 sentences. don't add anything that references the user like "based on the data you provided", just give the information in the most objective but smooth way possible. if multiple places offer the same stuff, you can merge the two places into one scentence to make it more concise.`;
+    const locationsMessage = `${JSON.stringify(locations, null, 2)} This data is from an app where users can upload leftover food for people on the CMU campus to come and grab. based on this information about which food is available where on campus, give me a short blurb summary. you don't need to mention any locations without food and don't have any introduction to the blurb, just get straight into the description of which food is where. Make the info flow smoothly limit the blurb to 2-3 sentences. don't add anything that references the user like "based on the data you provided", just give the information in the most objective but smooth way possible. if multiple places offer the same stuff, you can merge the two places into one scentence to make it more concise. Also use some emojis. the response in bullet points for each food option`;
     try {
       const result = await handleSendRequest(locationsMessage);
       if (!result) {
@@ -51,9 +51,21 @@ export default function GeminiChatCard({ locations, handleSendRequest, isLoading
 
   return (
     <>
-      <button onClick={() => setShowModal(true)} style={{
-        background: '#6366f1', color: 'white', border: 'none', borderRadius: 6, padding: '10px 24px', fontSize: 16, fontWeight: 600, cursor: 'pointer', margin: '24px 0'
-      }}>
+      <button
+        onClick={() => setShowModal(true)}
+        style={{
+          background: '#6366f1',
+          color: 'white',
+          border: 'none',
+          borderRadius: 6,
+          padding: '8px 18px',
+          fontSize: 15,
+          fontWeight: 600,
+          cursor: 'pointer',
+          margin: '24px 0',
+          marginLeft: 8
+        }}
+      >
         Ask Gemini about food options!
       </button>
       {showModal && (
@@ -106,7 +118,7 @@ export default function GeminiChatCard({ locations, handleSendRequest, isLoading
                 ) : (
                   <>
                     <strong style={{ color: '#6366f1', fontSize: 20 }}>Gemini says:</strong>
-                    <div style={{ marginTop: 12 }}>
+                    <div style={{ marginTop: 12, textAlign: 'left' }}>
                       {isLoadingMessage ? (
                         <p style={{ color: '#6366f1', fontStyle: 'italic' }}>Gemini is thinking...</p>
                       ) : (

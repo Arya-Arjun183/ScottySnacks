@@ -95,9 +95,26 @@ function MapUI({ onBack, locations = [] }) {
 
     return (
         <>
-        <button onClick={onBack} style={{ position: 'absolute', zIndex: 1000, bottom: 30, left: 30, padding: '10px 20px', fontSize: 16, borderRadius: 8, background: '#f8f8f8', border: '1.5px solid #bbb', cursor: 'pointer', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }}>
-            ← Back
-        </button>
+                <button
+                    onClick={onBack}
+                    style={{
+                        position: 'absolute',
+                        zIndex: 1000,
+                        bottom: 30,
+                        left: 30,
+                        background: '#6366f1',
+                        color: 'white',
+                        border: 'none',
+                        borderRadius: 6,
+                        padding: '8px 18px',
+                        fontSize: 15,
+                        fontWeight: 600,
+                        cursor: 'pointer',
+                        boxShadow: '0 2px 8px rgba(99,102,241,0.08)'
+                    }}
+                >
+                    ← Back
+                </button>
         <div style={{ width: '100vw', height: '100vh', margin: 0, position: 'relative', overflow: 'hidden' }}>
             <MapContainer 
                 center={[40.4445, -79.9420]} // Centered more to the right (east) and top (north)
