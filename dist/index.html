@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIND A BETTER NAME</title>
+    <link rel="stylesheet" href="/FoodTracker.2cdaf7bc.css">
+  </head>
+  <body>
+    <h1>Enter information about the food:</h1>
+    <form action="/action_page.php">
+      <label for="Food">What food is available: </label>
+      <textarea id="Food" name="Food" rows="1" oninput="autoGrow(this)" style="overflow: hidden"></textarea><br><br>
+      <label for="Tags">Special Tags: </label>
+      <input type="text" id="Tags" name="Tags"><br><br>
+      <input type="submit" value="Submit">
+
+      <script>function autoGrow(textarea) {
+    textarea.style.height = "auto";
+    textarea.style.height = textarea.scrollHeight + "px";
+}
+
+</script>
+    </form>
+  
+
+<script src="/FoodTracker.59712999.js"></script></body></html>
